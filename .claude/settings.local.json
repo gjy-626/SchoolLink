@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root -p123456 school_parent --default-character-set=utf8mb4)",
+      "Bash(python -X utf8 docs/generate_ppt.py)"
+    ]
+  }
+}
